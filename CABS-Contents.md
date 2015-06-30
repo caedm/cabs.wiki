@@ -44,15 +44,20 @@ For example, the Windows Client made by The Installer is a .zip containing an in
 The Installer should be run on a Linux system. If you want to use the actual python script, python2.7 must be installed.
 
 ##The Interface
-The Interface is a website made with [Django](https://www.djangoproject.com/) that works directly with the Broker. It is not required, but it makes it much simpler to add and remove machines, configure pools, change settings, and monitor Broker history. It must be connected to the same database that the Broker uses.
+The Interface is a website made with [Django](https://www.djangoproject.com/) that works directly with the Broker. It is not required, but it makes it much simpler to add and remove machines, configure pools, change settings, and monitor Broker history. It must be connected to the same database that the Broker uses. It authenticates using an LDAP or Active Directory group.
 
 ####Configuration:
+Since the Interface is a Django app, it's configuration is in the project settings, which is generated with the interface_install.sh script (which calls the createSettings.py script).
 
 ####Requirements:
+The Interface requires a web server to run, and for security reasons should forward all traffic to https.  
+It requires python2.7, python-mysqldb ,libmysqlclient18, libmysqlclient-dev, python-dev, libldap2-dev, libsasl2-dev, and libssl-dev
+It also requires django 17 or greater, python-ldap, django_auth_ldap, MySQL-python, all of which should preferably be installed in a python virtual environment.
 
+The interface_install.sh script tries to run on a Debian based machine, and install a new apache2 server and fulfill all the requirements.
 
 ##Other Tools
-
+Another tool included is traffic_test.py, and it's windows built version CABS_Breaker.exe. It is a simple DOS commandline tool especially made for CABS, so as to test the amount of traffic a system can handle. It can start a SYN flood, use the ssl certificate, and many more options.
 
 ##Useful non-CABS tools
-
+For building binarys from python scripts, [pyinstaller](https://github.com/pyinstaller/pyinstaller) is invaluable. Also [NSIS](http://nsis.sourceforge.net/Main_Page) is an incredible tool for creating installers for Windows machines.
