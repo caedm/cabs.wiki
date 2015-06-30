@@ -57,7 +57,7 @@ It also requires django 17 or greater, python-ldap, django_auth_ldap, MySQL-pyth
 The interface_install.sh script tries to run on a Debian based machine, and install a new apache2 server and fulfill all the requirements.
 
 ##Other Tools
-Another tool included is traffic_test.py, and it's windows built version CABS_Breaker.exe. It is a simple DOS commandline tool especially made for CABS, so as to test the amount of traffic a system can handle. It can start a SYN flood, use the ssl certificate, and many more options.
+Another tool included is traffic_test.py, and it's windows built version CABS_Breaker.exe. It is a simple DOS command line tool especially made for CABS, so as to test the amount of traffic a system can handle. It can start a SYN flood, use the ssl certificate, and many more options.
 
 ##Useful non-CABS tools
-For building binarys from python scripts, [pyinstaller](https://github.com/pyinstaller/pyinstaller) is invaluable. Also [NSIS](http://nsis.sourceforge.net/Main_Page) is an incredible tool for creating installers for Windows machines.
+For building binaries from python scripts, [pyinstaller](https://github.com/pyinstaller/pyinstaller) is invaluable. Also [NSIS](http://nsis.sourceforge.net/Main_Page) is an incredible tool for creating installers for Windows machines.
