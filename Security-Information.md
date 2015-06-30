@@ -3,7 +3,7 @@
 - The Broker will blacklist any addresses that tries to connect too many times per minute, and notify the administrator.
 - The Broker will blacklist any addresses that give incorrect credentials too many times per hour, and notify the administrator.
 
-##Information Security:
+##Information Security
 - All communication between the Client and Broker, the Broker and Database, or the Agent and Broker will be secured with SSL protocol. The Broker's private key should be kept secure. The corresponding certificate should be distributed discretely with the Clients and Agents.
 
 ##Injection/Fuzzing
