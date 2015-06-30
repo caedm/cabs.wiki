@@ -25,20 +25,26 @@ The Client reads it's settings from a configuration file CABS_client.conf in the
 The Client is built for 32 bit systems, but works easily on 64 bit systems. It can be recompiled on a new system to support that system. It can also be run as a python module on any system that has Python2.7 installed,  the [wxPython](http://www.wxpython.org/) package and optionally the [psutil](https://github.com/giampaolo/psutil) package for working more seamlessly with RGS.
 
 ##The Agent
+The Agent is a daemon process that runs upon machine startup, and will report to the Broker the logged in users every set amount of time. This way the Broker knows if a machine in its pools is active and/or in use.
 
 ####Configuration:
+On a Windows machine the Agent looks for its configuration file in `\Program Files\CABS\Agent\CABS_agent.conf` or `\Program Files (x86)\CABS\Agent\CABS_agent.conf`.  
+On a Linux machine the Agent looks for CABS_agent.conf in it's own directory.
 
 ####Requirements:
+The Agent must be set up to run at machine startup, and contact the Broker. The installers for Windows and Linux should set this up.
 
 
 ##The Installer
-
+"The Installer" is a script create_installers.py, which has a built binary version, create_installers. It is a TUI for setting the configuration for a whole CABS system in one place, generate needed SSL certificates, and create the packages for each individual piece on each platform. It should be run on a Linux machine.
 ####Configuration:
-
+The Installer requires no configuration. However, for some packages some extra compiling may be desired.  
+For example, the Windows Client made by The Installer is a .zip containing an installer.exe, a certificate.pem, and the generated CABS_client.conf. In the /Source/Client/build/win_client directory is a Client_Comp_Install.nsi that can easily be used with [NSIS](http://nsis.sourceforge.net/Main_Page) to create one installer.exe containing all the needed files to be distributed to your system users.
 ####Requirements:
-
+The Installer should be run on a Linux system. If you want to use the actual python script, python2.7 must be installed.
 
 ##The Interface
+The Interface is a website made with [Django](https://www.djangoproject.com/) that works directly with the Broker. It is not required, but it makes it much simpler to add and remove machines, configure pools, change settings, and monitor Broker history. It must be connected to the same database that the Broker uses.
 
 ####Configuration:
 
