@@ -1,4 +1,4 @@
-# CABS
+#CABS
 CABS stands for Connection Automation/Brokerage System.
 It is a system designed to be used to authenticate and keep track of clients making remote connections to pools of remote machines. It was built especially to work with HP's RGS system, as a replacement for their now underdeveloped SAM (Session Allocation Manager) software, however CABS is a versatile system that easily can be adapted to many connection types.
 
