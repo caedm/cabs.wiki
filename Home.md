@@ -1,6 +1,6 @@
 #Welcome to the CABS wiki#
 
-* [What is CABS?](/What-is-CABS%3F)
+* [What is CABS?](jordan9001/CABS/wiki)
 * [CABS Contents]()
 * [Installation]()
 * [Changing Settings]()
