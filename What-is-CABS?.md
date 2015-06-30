@@ -11,7 +11,7 @@ It is a system designed to be used to authenticate and keep track of clients mak
 * An event-driven Broker/server built with [Twisted}(https://twistedmatrix.com/)
 
 ##Technical Details
-### Overview of a typical connection
+### Overview of a Typical Connection
 1. The Client sends a secure request to the Broker with user credentials, and the machines RGS version.
 2. The Broker confirms the RGS version number, the user's credentials, and lists the available machine pools.
 3. The user chooses from a machine pool.
@@ -23,14 +23,8 @@ It is a system designed to be used to authenticate and keep track of clients mak
 9. On confirmed logoff the Agent tells the Broker the machine is free again.
 10. The Broker makes a note in the log, then removes the entry from the database.
 
-
-The Broker will be written in python, relying on the Twisted python package, which is an event-driven networking engine.
-Another option would be the Tornado library, but in this case tornado would not provide any real advantage.
-The typical speed bottleneck for this system will be the database server.
-
-###Information on twisted:
+###Information on Twisted and Event-Driven Networking
+Event-driven networking allows multiple simultaneous connections, and greatly increases speed and scalability of a system.
 Twisted is a event-driven networking engine, to allow asynchronous socket connection handling.
 Twisted is licensed under the open source MIT license.
 Twisted has a very clear API, and provides simplicity while adding security and speed.
-All open tickets for twisted are not applicable bugs to this project, which will just be using a handful of the core functions.
-Twisted has a nice add on to work directly with LDAP, for our authentication needs.
