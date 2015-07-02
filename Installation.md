@@ -8,7 +8,7 @@ The Installer(create_installers.py or a binary compiled from it) is a graphical 
 The Installer must be in the top directory of a file system arranged like the git repository. That is it must be in a directory that contains the directory Source, which contains the directories Agent, Broker, Client, and Interface. Each of these directories has a 'build' directory with any compiled items or installation scripts, according to the directory.  
 The Installer probably only runs on Linux.
 
-Be careful, if you use the SSL key generation provided in the Installer, then those keys will remain in Source/Shared for future use. Make sure these remain secure.
+Be careful, if you use the SSL key generation provided in the Installer, then those keys will remain in Source/Shared for future use. Make sure these remain secure. The Source/Shared directory is also the directory in which to place needed certificates before running the installer, in order to distribute these with the installer packages.
 
 ####The Client####
 The Client(CABS_client.py or a binary compiled from it) needs to be installed into a location with its CABS_client.conf file, its Header.png, and any .pem files needed.
