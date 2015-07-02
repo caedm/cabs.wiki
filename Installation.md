@@ -21,11 +21,11 @@ The Agent(CABS_agent.py or a binary compiled from it) needs to be installed into
 The Agent has a script install_agent.sh for Linux, and Install_CABS_Agent.exe for Windows.
 
 ####The Broker####
-The Broker requires that the MySQL database be configured beforehand (the script setupDatabase.py will look at the CABS_server.conf file and configure the database, but this still requires a user and password created on that database beforehand). The Broker must be in the same directory as the CABS_server.conf and any needed .pem files (specified in CABS_server.conf as the SSL_Priv_key and SSL_Cert). 
+The Broker requires that the MySQL database be configured beforehand (the script setupDatabase.py will look at the CABS_server.conf file and configure the database, but this still requires a user and password created on that database beforehand). The Broker must be in the same directory as the CABS_server.conf and any needed .pem files (specified in CABS_server.conf as the SSL_Priv_Key and SSL_Cert for the Broker's certificate, and the Auth_Cert for a certificate from the Authentication Server).
 
 The Broker has a script installer.sh for Linux.
 
 ####The Interface####
-The Interface is a Django app, so it can be installed like any Django app, as long as there is a database in the settings called cabs, and LDAP authentication is correctly set. There also needs to be a web server. As of now, there is no need for any static file serving with this app. The best way to install this manually is to look at the installer provided.
+The Interface is a Django app, so it can be installed like any Django app, as long as there is a database in the settings called cabs, and LDAP authentication is correctly set. There also needs to be a web server. As of now, there is no need for any static file serving with this app. The best way to install this manually is to look at the installer provided. It is important that the proper certificates be placed in the proper location; the certificates for the website, and the certificate to connect to the Authentication Server.
 
 The Interface has a script interface_install.sh meant for Debian Systems, which must be placed by the create_installers script, with it's generated configuration file.
