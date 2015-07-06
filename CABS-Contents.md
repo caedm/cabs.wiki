@@ -52,7 +52,7 @@ Since the Interface is a Django app, it's configuration is in the project settin
 ####Requirements:
 The Interface requires a web server to run, and for security reasons should forward all traffic to https.  
 It requires python2.7, python-mysqldb ,libmysqlclient18, libmysqlclient-dev, python-dev, libldap2-dev, libsasl2-dev, and libssl-dev.  
-It also requires django 17 or greater, python-ldap, django_auth_ldap, MySQL-python, all of which should preferably be installed in a python virtual environment with pip.
+It also requires django 17 or greater, python-ldap, django_auth_ldap, MySQL-python, dnspython, all of which should preferably be installed in a python virtual environment with pip.
 
 The interface_install.sh script tries to run on a Debian based machine, and install a new apache2 server and fulfill all the requirements.
 
