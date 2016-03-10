@@ -40,7 +40,7 @@ The Agent is a daemon process that runs upon machine startup, and will report
 to the Broker the logged in users every set amount of time. This way the Broker
 knows if a machine in its pools is active and/or in use.
 
-###The Interface
+###The Admin Interface
 The Interface is a Django website that works directly with the Broker. It is
 not required, but it makes it much simpler to add and remove machines,
 configure pools, change settings, and monitor Broker history. It must be
