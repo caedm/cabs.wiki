@@ -8,7 +8,7 @@ to work with HP's RGS system, as a replacement for their now discontinued SAM
 can be adapted to many connection types.
 
 ## Overview of a Typical Connection
-1. The Client sends a secure request to the Broker with user credentials, and the machines RGS version.
+1. The Client sends a secure request to the Broker with user credentials, and the machine's RGS version.
 2. The Broker confirms the RGS version number, the user's credentials, and lists the available machine pools.
 3. The user chooses from a machine pool.
 4. The Broker finds an open machine in the pool's database, and puts an entry in the database assigning that user to the machine.
