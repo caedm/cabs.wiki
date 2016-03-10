@@ -1,17 +1,13 @@
 #CABS
-CABS stands for Connection Automation/Brokerage System.
-It is a system designed to be used to authenticate and keep track of clients making remote connections to pools of remote machines. It was built especially to work with HP's RGS system, as a replacement for their now underdeveloped SAM (Session Allocation Manager) software, however CABS is a versatile system that easily can be adapted to many connection types.
+Connection Automation/Brokerage System.
 
-##Features
-* An easy to use Administrator web interface
-* A tool for creating preconfigured installation packages
-* All pieces are written in simple python, and are easily customization
-* Ready-built Client and Agent binaries that do not require python
-* Easily customizable configuration files
-* An event-driven Broker/server built with [Twisted}(https://twistedmatrix.com/)
+CABS is a system designed to be used to authenticate and keep track of clients
+making remote connections to pools of remote machines. It was built especially
+to work with HP's RGS system, as a replacement for their now underdeveloped SAM
+(Session Allocation Manager) software, however CABS is a versatile system that
+can be adapted to many connection types.
 
-##Technical Details
-### Overview of a Typical Connection
+## Overview of a Typical Connection
 1. The Client sends a secure request to the Broker with user credentials, and the machines RGS version.
 2. The Broker confirms the RGS version number, the user's credentials, and lists the available machine pools.
 3. The user chooses from a machine pool.
@@ -23,8 +19,34 @@ It is a system designed to be used to authenticate and keep track of clients mak
 9. On confirmed logoff the Agent tells the Broker the machine is free again.
 10. The Broker makes a note in the log, then removes the entry from the database.
 
-###Information on Twisted and Event-Driven Networking
-Event-driven networking allows multiple simultaneous connections, and greatly increases speed and scalability of a system.
-Twisted is a event-driven networking engine, to allow asynchronous socket connection handling.
-Twisted is licensed under the open source MIT license.
-Twisted has a very clear API, and provides simplicity while adding security and speed.
+##The Individual Pieces
+A complete CABS setup includes several working parts: the broker, the client,
+the agent and the interface.
+
+###The Broker
+The Broker is the heart of CABS. It acts as a custom server, receiving
+information from the Agents about it's machines, handling requests from the
+clients, and authenticating them against an LDAP or Active Directory server. It
+manages all of this through a MySQL server that can be local, or remote, and
+can be shared among multiple Brokers for load balancing.
+
+###The Client
+The Client can open the RGS receiver to a connection after receiving the
+connection data from the Broker. Alternatively, the Client can be told to
+execute a different command upon receiving the connection information.
+
+###The Agent
+The Agent is a daemon process that runs upon machine startup, and will report
+to the Broker the logged in users every set amount of time. This way the Broker
+knows if a machine in its pools is active and/or in use.
+
+###The Interface
+The Interface is a Django website that works directly with the Broker. It is
+not required, but it makes it much simpler to add and remove machines,
+configure pools, change settings, and monitor Broker history. It must be
+connected to the same database that the Broker uses. It authenticates using an
+LDAP or Active Directory group.
+
+####Graphing
+CABS Graph is an appendage to the interface. It generates usage graphs of all
+the machines every five minutes and copies them over to the interface.
