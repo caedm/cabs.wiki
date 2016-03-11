@@ -47,7 +47,18 @@ It must be connected to the same database that the Broker uses. It authenticates
 LDAP or Active Directory group.
 
 ###The Monitor
-The Monitor script uses Auto-It to verify that each RGS Sender service is still functioning properly on each agent machine.  The monitor detects RGS Senders that are in a hung state and disables those machines from the active pools available on the broker.  The monitor will also take proactive steps to bring hung senders back on line if there are no currently logged-in users on a machine.  First, the monitor will disable a hung blade on the broker so no clients will attempt to use it.  The monitor then sends a command to the agent to restart the RGS Sender service on the machine in question.  If that does not resolve the problem it will instruct the agent to reboot the operating system.  Once the monitor sees that the RGS Sender service is back on line, it will once again allow connections to that Sender.  If an administrator manually disables an agent, then the monitor will ignore it completely.  
+The Monitor script uses Auto-It to verify that each RGS Sender service is still
+functioning properly on each agent machine.  The monitor detects RGS Senders
+that are in a hung state and disables those machines from the active pools
+available on the broker.  The monitor will also take proactive steps to bring
+hung senders back on line if there are no currently logged-in users on a
+machine.  First, the monitor will disable a hung blade on the broker so no
+clients will attempt to use it.  The monitor then sends a command to the agent
+to restart the RGS Sender service on the machine in question.  If that does not
+resolve the problem it will instruct the agent to reboot the operating system.
+Once the monitor sees that the RGS Sender service is back on line, it will once
+again allow connections to that Sender.  If an administrator manually disables
+an agent, then the monitor will ignore it completely.  
 
 ##System Requirements
  - We run the Broker and the Admin Interface on a Debian server. We have them on the same server for
