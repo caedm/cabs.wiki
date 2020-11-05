@@ -1,8 +1,8 @@
-# What is a connection protocol?
+## What is a connection protocol?
 
-# Adding a connection protocol
+## Adding a connection protocol
 
-# Currently supported protocols
+## Currently supported protocols
 
 ### RGS
 
