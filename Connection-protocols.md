@@ -1,4 +1,6 @@
-# Adding a protocol
+# What is a connection protocol?
+
+# Adding a connection protocol
 
 # Currently supported protocols
 
