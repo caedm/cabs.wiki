@@ -1,6 +1,19 @@
-#Welcome to the CABS wiki#
-_Connection Automation/Brokerage System_
+# What is CABS
 
-* [What is CABS?](What-is-CABS%3F)
-* [Changing Settings](Changing-Settings)
-* [Security Information](Security-Information)
+# Architecture
+
+## Admin Site
+
+## Broker
+
+## Database
+
+## LDAP
+
+## Agents
+
+## Clients
+
+## Auto-It Checker
+
+
