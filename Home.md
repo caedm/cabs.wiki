@@ -1,6 +1,6 @@
 # What is CABS
 
-### Architecture
+# Architecture
 
 ### Admin Site
 
