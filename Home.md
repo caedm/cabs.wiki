@@ -9,12 +9,13 @@ This system was initially coded to handle brokering connections to HP's RGS prot
 All of the components have been written in Python and could theoretically be supported on most any operating system with a bit of work.  The client currently has been tested on Windows, Linux and Mac.  The agent has been tested on Windows and Linux.  The broker and management website have been tested on Linux.  The Auto-It checker has only been written for and tested on Windows.
 
 ## Frequently asked questions
-###  What connection protocols are supported?
-
+###  What connection protocols are supported
+RDP and RGS are completely supported and already implemented, but adding new protocols is not that hard.  
+ 
 ### Can a broker handle multiple protocols simultaneously?
+Currently no.  When a client connects to a broker, it is assumed that all of the agents reporting to that broker are all using the same connection protocol, such as RGS, or ssh, or RDP.  There is currently no code on the broker to keep track of what connection protocols an agent will talk, and what connection protocols a client has available.  The current method to support more than one protocol is to run more than one broker and use different branded clients to establish connections.
 
 ### Why Python?
-
-
+Python was chosen for portability between Windows, Mac and Linux.
 
 
