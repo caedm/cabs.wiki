@@ -2,18 +2,18 @@
 
 # Architecture
 
-## Admin Site
+### Admin Site
 
-## Broker
+### Broker
 
-## Database
+### Database
 
-## LDAP
+### LDAP
 
-## Agents
+### Agents
 
-## Clients
+### Clients
 
-## Auto-It Checker
+### Auto-It Checker
 
 
