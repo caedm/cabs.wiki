@@ -1,0 +1,1 @@
+Purpose of the Auto-It Checker
