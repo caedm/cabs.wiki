@@ -13,7 +13,7 @@ All of the components have been written in Python and could theoretically be sup
 RDP and RGS are completely supported and already implemented, but adding new protocols is not that hard.  
  
 ### Can a broker handle multiple protocols simultaneously?
-Currently no.  When a client connects to a broker, it is assumed that all of the agents reporting to that broker are all using the same connection protocol, such as RGS, or ssh, or RDP.  There is currently no code on the broker to keep track of what connection protocols an agent will talk, and what connection protocols a client has available.  The current method to support more than one protocol is to run more than one broker and use different branded clients to establish connections.
+Currently no.  When a client connects to a broker, it is assumed that all of the agents querying that broker are all using the same connection protocol, such as RGS, or ssh, or RDP.  There is currently no code on the broker to keep track of what connection protocols an agent can or client talk.  The current method to support more than one protocol is to run more than one broker server on separate machines or ports and use different branded clients connecting on different server ports or IP addresses to establish connections.
 
 ### Why Python?
 Python was chosen for portability between Windows, Mac and Linux.
