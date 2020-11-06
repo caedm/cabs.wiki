@@ -12,13 +12,13 @@ The broker is in charge of assigning machines to remote clients. If using LDAP, 
 The client sends the user's LDAP login information and any additional arguments (such as pool name). In return, the broker sends the address of an available agent. The CABS client then runs the remote desktop application and passes the agent's address as an argument. The connection it establishes is independent to the broker.
 
 ### Agent
-The agent monitors the remote desktop host and reports its state. It sends a heartbeat every minute to the broker to say that it is either available or in use. The agent also listens for instructions from the broker such as to perform a system reboot. If the agent is not yet registered in the database, the broker will receive its heartbeat and add it to the database, but will not assign it to any pools. (Is the heartbeat every minute? Are there any other important functions for the agent?)
+The agent monitors the remote desktop host and reports its state. It sends a heartbeat every minute to the broker to say that it is either available or in use. The agent also listens for instructions from the broker such as to perform a system reboot. If the agent is not yet registered in the database, the broker will receive its heartbeat and add it to the database, but will not assign it to any pools.
 
 ### Auto-It Checker
 Used only for RGS configurations, this tool automates system management tasks. It communicates with the broker and watches for agents that have stopped sending heartbeats. When it sees that an agent is down, it attempts to fix it by telling the broker to reboot the agent's machine. After a while, if the agent still doesn't come back online, the auto-it watcher tells the embedded server management to power cycle the unresponsive agent. This usually resolves hung systems.
 
 ### Database
-The database holds many relevant tables, most notably lists the lists of available agents and pools. Agents are automatically added to the database as they start sending heartbeats to the broker. Pools and agents can be managed using the Admin site. (What other databases are there?)
+The database holds many relevant tables, most notably lists the lists of available agents and pools. Agents are automatically added to the database as they start sending heartbeats to the broker. Pools and agents can be managed using the Admin site.
 
 ### Admin Site
 The admin site can be set up for LDAP authentication. It configures the database to manage which agents are available and who can connect to them. The admin site can create pools, add agents to them, and restrict pools to certain groups.
@@ -27,7 +27,7 @@ The admin site can be set up for LDAP authentication. It configures the database
 For organizations with user authentication, CABS can be set up with LDAP compatibility. With LDAP enabled, users need to authenticate in order talk to the broker. They can connect to agents within certain pools based on their group membership. Admins also have to authenticate in order to access the admin site.
 
 ## System compatibility
-All of the components have been written in Python and could theoretically be supported on most any operating system with a bit of work.  The client currently has been tested on Windows, Linux and Mac.  The agent has been tested on Windows and Linux.  The broker and management website have been tested on Linux.  The Auto-It checker has only been written for and tested on Windows.
+All the components were written in Python and could theoretically be supported on any operating system with a bit of work.  The client currently has been tested on Windows, Linux and Mac.  The agent has been tested on Windows and Linux.  The broker and management website have been tested on Linux.  The Auto-It checker has only been written for and tested on Windows.
 
 ## Frequently asked questions
 ###  What connection protocols are supported
