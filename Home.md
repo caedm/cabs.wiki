@@ -29,6 +29,22 @@ For organizations with user authentication, CABS can be set up with LDAP compati
 ## System compatibility
 All the components were written in Python and could theoretically be supported on any operating system with a bit of work.  The client currently has been tested on Windows, Linux and Mac.  The agent has been tested on Windows and Linux.  The broker and management website have been tested on Linux.  The Auto-It checker has only been written for and tested on Windows.
 
+|   | Windows | Linux | macOS |
+|--|:-:|:--:|:-----:|
+|**Broker**| No |✓ Yes | No |
+|**RDP GUI Client**|✓ Yes | No| No|
+|**RDP CLI Client** | No |✓ Yes |✓ Yes |
+|**RGS GUI Client**|✓ Yes |✓ Yes | No|
+|**RGS CLI Client**| No | No |✓ Yes |
+|**Agent**|✓ Yes |✓ Yes | No|
+|**RDP GUI Client**|✓ Yes |No | No |
+|**Database**|  No |✓ Yes |  No |
+|**Admin Site**|  No  |✓ Yes | No|
+|**Auto-It Checker**|✓ Yes |No | No |
+
+Note that a "No" in most cases does not mean it is incompatible, but rather that it has not yet been tested on that operating system.
+
+
 ## Frequently asked questions
 ###  What connection protocols are supported
 RDP and RGS are completely supported and already implemented, but adding new protocols is not that hard.  
