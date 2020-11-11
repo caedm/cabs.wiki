@@ -5,7 +5,7 @@ This system was initially coded to handle brokering connections to HP's RGS prot
 
 ## Architecture overview
 
-Running a cabs system involves running a [[broker]], [[agents]], an admin website, clients, a database, an optional auto-it checker, and the option to use LDAP for authentication and association to various pools by group membership.
+Running a cabs system involves running a [[broker]], [[agents]], an [[admin website]], [[clients]], a [[database]], an optional [[auto-it checker]], and the option to use [[LDAP]] for authentication and association to various [[pools]] by group membership.
 
 
 ## System compatibility
