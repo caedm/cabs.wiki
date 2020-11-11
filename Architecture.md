@@ -1,7 +1,7 @@
 # Architecture
 
 ### Broker
-The [[broker]] is in charge of assigning machines to remote [[clients]]. If using [[LDAP]], it first receives the user's login information from the [[CABS client]] and uses it to authenticate with [[LDAP]]. Then it gets a list of available [[agents]] from the [[database]] and chooses one to pass to the [[CABS client]]. Additionally, the [[broker]] periodically receives a heartbeat from each agent which it uses to update the agents' states in the [[database]].
+The [[broker]] is in charge of assigning machines to remote [[clients]]. If using [[LDAP]], it first receives the user's login information from the [[CABS client|clients]] and uses it to authenticate with [[LDAP]]. Then it gets a list of available [[agents]] from the [[database]] and chooses one to pass to the [[CABS client|clients]]. Additionally, the [[broker]] periodically receives a heartbeat from each [[agent|agents]] which it uses to update the agents' states in the [[database]].
 
 ### Client
 The client sends the user's LDAP login information and any additional arguments (such as pool name). In return, the broker sends the address of an available agent. The CABS client then runs the remote desktop application and passes the agent's address as an argument. The connection it establishes is independent to the broker.
