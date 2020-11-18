@@ -1,4 +1,4 @@
-A cabs client, is Python code that runs on an end-user's computer that queries the broker for an available machine.  The cabs client allows a user to choose what kind of machine to connect to from a list of [[pools]].  Once a pool is chosen, the [[broker]] returns the name of an available [[agent]] machine from that pool.  The cabs client then will launch the appropriate protocol specific client, to connect to the machine specified by the broker.  
+A cabs client, is Python code that runs on an end-user's computer that queries the broker for an available machine.  The cabs client allows a user to choose what kind of machine to connect to from a list of [[pools]].  Once a pool is chosen, the [[broker]] returns the name of an available [[agent|agents]] machine from that pool.  The cabs client then will launch the appropriate protocol specific client, to connect to the machine specified by the broker.  
 
 ### Detailed description of how the client works:
 
