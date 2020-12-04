@@ -2,6 +2,8 @@ A pool is a group of [[agent|agents]] machines that a user can connect to.  When
 
 Typically a pool is a group of machines with some common element that a user would be looking for when choosing what type of machine to connect to.  It could be that a certain group of machines has CAD software installed, or photo editing software, or math software.  Pools could be divided into Windows and Linux.  When a user chooses a pool, the broker connects them randomly to a machine in that pool, so if there are machines with special software or other resources, those machines should be in a separate pool so users can choose to directly connect to that type of machine.
 
+![Secondary Pool](https://user-images.githubusercontent.com/74023548/101221026-11d85b80-3644-11eb-80ff-2fdfb1a8b4ae.png)
+
 ### Primary pools
 A primary pool is a pool as described above such that users can connect directly to that group of machines from a cabs client menu.
 
