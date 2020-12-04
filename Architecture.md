@@ -1,5 +1,5 @@
 # Architecture
-
+![Basic Architecture Diagram](https://user-images.githubusercontent.com/74023548/101221099-39c7bf00-3644-11eb-91e1-a5bf3edea65a.png)
 ### Broker
 The [[broker]] is in charge of assigning machines to remote [[clients]]. If using [[LDAP]], it first receives the user's login information from the [[CABS client|clients]] and uses it to authenticate with [[LDAP]]. Then it gets a list of available [[agents]] from the [[database]] and chooses one to pass to the [[CABS client|clients]]. Additionally, the [[broker]] periodically receives a heartbeat from each [[agent|agents]] which it uses to update the agents' states in the [[database]].
 
