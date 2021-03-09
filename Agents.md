@@ -7,7 +7,7 @@ The agent does not care how a user is logged in, whether from the local terminal
 
 ## Agent checks
 
-The agent checks to make sure that a client can connect to that agent server with whatever protocol is specified in the agent config or code.  The agent then reports back to the broker if that machine is able to handle a connection.
+The agent uses wither the default agent check or the custom agent check to determine if the host is ready to accept connections.  The agent then reports back to the broker if that machine is able to handle a connection.
 
 ### Default agent check
 
